@@ -1,0 +1,106 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hariii | Creative Designer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #0b0b0d;
+      color: #f5f2ed;
+      font-family: Arial, sans-serif;
+    }
+    .wrap { width: 90%; max-width: 1100px; margin: auto; }
+    nav {
+      padding: 25px 0;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #29292f;
+    }
+    nav a { color: #aaa; text-decoration: none; margin-left: 18px; }
+    .logo { font-size: 25px; font-weight: bold; color: #c8ff4d; }
+    .hero { padding: 100px 0; }
+    .tag { color: #c8ff4d; letter-spacing: 3px; }
+    h1 { font-size: clamp(55px, 10vw, 100px); margin: 20px 0; }
+    h1 span { color: #c8ff4d; }
+    p { color: #aaa; line-height: 1.8; }
+    .btn {
+      display: inline-block; padding: 14px 22px;
+      background: #c8ff4d; color: #111;
+      text-decoration: none; margin-top: 20px; font-weight: bold;
+    }
+    section { padding: 55px 0; border-top: 1px solid #29292f; }
+    h2 { font-size: 38px; }
+    .grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .card { background: #17171c; padding: 25px; border: 1px solid #29292f; }
+    .card h3 { color: #c8ff4d; }
+    .skills span {
+      display: inline-block; padding: 12px 16px;
+      border: 1px solid #444; margin: 5px;
+    }
+    footer { padding: 25px 0; color: #888; }
+    @media(max-width:650px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 65px 0; }
+      nav a { margin-left: 8px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">H.</div>
+    <div>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="tag">GRAPHIC DESIGNER · VISUAL CREATOR</div>
+    <h1>Ideas into<br><span>impact.</span></h1>
+    <p>Hey, I'm Hariii. I create bold visuals, creative designs and engaging digital experiences.</p>
+    <a class="btn" href="#contact">Let's work together ↗</a>
+  </div>
+
+  <section id="work">
+    <h2>What I do</h2>
+    <div class="grid">
+      <div class="card"><h3>Graphic Design</h3><p>Creative visuals, layouts and designs.</p></div>
+      <div class="card"><h3>Video Editing</h3><p>Engaging videos and visual storytelling.</p></div>
+      <div class="card"><h3>Motion & VFX</h3><p>Animation and visual effects.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>My Skills</h2>
+    <div class="skills">
+      <span>Photoshop</span>
+      <span>Premiere Pro</span>
+      <span>After Effects</span>
+      <span>Visual Design</span>
+      <span>Video Editing</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm Hariii, an aspiring graphic designer and visual creator. I'm pursuing B.Tech at Potti Sriramulu College of Engineering and Technology, graduating in 2027. I'm a fresher, passionate about learning and creating.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p>Email: hariduddi3@gmail.com</p>
+    <p>Phone: +91 79958 17167</p>
+    <a class="btn" href="mailto:hariduddi3@gmail.com">Contact Me</a>
+  </section>
+
+  <footer>© 2026 Hariii. All rights reserved.</footer>
+</div>
+</body>
+</html>
